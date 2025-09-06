@@ -1,0 +1,6 @@
+.env
+.venv/
+workdir/
+.cache_wm/
+.cache/
+*.mp3
